@@ -7,6 +7,7 @@ let min = dates[0]
 			min = dates[i]
 		}
 	}
+	return min
 }
 
 // Do not change the code
